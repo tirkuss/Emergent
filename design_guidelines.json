@@ -1,0 +1,161 @@
+{
+  "project_context": {
+    "domain": "Healthcare / Dental / Orthodontics",
+    "theme": "Light",
+    "archetype": "Archetype 1: Organic & Earthy (Fused with Swiss Precision)",
+    "mood": "Clean, trustworthy, clinical yet warm, and modern.",
+    "core_philosophy": "Orthodontic management requires intense data entry and tracking. The UI must strip away all aggressive medical 'blue/teal' cliches. We use a 'Warm Clinical' approach: Bone-white backgrounds, warm stone grays, and muted sage accents to reduce cognitive fatigue while maintaining a highly professional, high-end private clinic feel."
+  },
+  "colors": {
+    "background": {
+      "primary": "#FBFBF9",
+      "secondary": "#F2F2EF",
+      "tertiary": "#EAEAE6"
+    },
+    "text": {
+      "primary": "#1C1C1A",
+      "secondary": "#5C5C58",
+      "tertiary": "#8A8A85",
+      "inverse": "#FFFFFF"
+    },
+    "accents": {
+      "primary": "#6F8E7C",
+      "primary_hover": "#5A7767",
+      "primary_light": "#E9F0EC",
+      "destructive": "#D95D5D",
+      "destructive_light": "#FDECEC",
+      "warning": "#D99B5D",
+      "success": "#6F8E7C"
+    },
+    "borders": {
+      "default": "#E2E2DE",
+      "focus": "#6F8E7C"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Manrope"
+    },
+    "sizes": {
+      "h1": "text-4xl tracking-tight leading-none",
+      "h2": "text-3xl tracking-tight leading-tight",
+      "h3": "text-2xl tracking-tight leading-snug",
+      "h4": "text-xl font-medium tracking-tight",
+      "body_large": "text-lg leading-relaxed",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm leading-normal",
+      "overline": "text-xs uppercase tracking-[0.2em] font-bold"
+    },
+    "rules": [
+      "Headings strictly use Outfit with tight letter spacing to impart a modern architectural feel.",
+      "Body text uses Manrope for exceptional legibility during data-heavy reading.",
+      "Never use pure black; text.primary is #1C1C1A.",
+      "Avoid centering text. Default to left-alignment for scanning efficiency in clinical settings."
+    ]
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing over dense packing. Use padding scales that let the data breathe.",
+    "scale": {
+      "screen_padding": "p-6 md:p-8",
+      "section_gap": "gap-8",
+      "item_gap": "gap-4",
+      "inner_padding": "p-4 md:p-6"
+    },
+    "radii": {
+      "card": "rounded-2xl",
+      "button": "rounded-xl",
+      "input": "rounded-xl",
+      "image": "rounded-2xl"
+    },
+    "shadows": {
+      "soft": "shadow-[0_4px_24px_rgba(28,28,26,0.04)]",
+      "floating": "shadow-[0_12px_40px_rgba(28,28,26,0.08)]"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#6F8E7C] text-white rounded-xl py-4 px-6 font-medium text-base shadow-[0_4px_12px_rgba(111,142,124,0.2)]",
+      "secondary": "bg-[#EAEAE6] text-[#1C1C1A] rounded-xl py-4 px-6 font-medium text-base",
+      "outline": "border-2 border-[#E2E2DE] text-[#1C1C1A] rounded-xl py-4 px-6 font-medium text-base",
+      "fab": "absolute bottom-6 right-6 w-16 h-16 rounded-full bg-[#1C1C1A] text-white flex items-center justify-center shadow-floating z-50"
+    },
+    "inputs": {
+      "default": "bg-white border border-[#E2E2DE] rounded-xl px-4 py-3.5 text-base text-[#1C1C1A] focus:border-[#6F8E7C] focus:bg-[#FBFBF9]",
+      "search": "bg-[#F2F2EF] border-none rounded-xl px-4 py-3.5 text-base text-[#1C1C1A] flex-row items-center",
+      "label": "text-sm font-medium text-[#5C5C58] mb-2"
+    },
+    "cards": {
+      "patient_list_item": "bg-white p-4 rounded-2xl border border-[#E2E2DE] flex-row items-center justify-between mb-3",
+      "profile_section": "bg-white p-6 rounded-2xl border border-[#E2E2DE] mb-6",
+      "history_timeline_item": "pl-6 border-l-2 border-[#EAEAE6] pb-6 relative"
+    },
+    "icons": {
+      "library": "lucide-react-native",
+      "style": "Stroke width 1.5, slightly oversized (24px default) for touch targets."
+    }
+  },
+  "screens": {
+    "Home": {
+      "header": "Clean Topbar with 'Patient Tracker' heading and settings icon. No colored app bars.",
+      "search": "Prominent sticky search bar at the top of the list with 'Search patients...' placeholder.",
+      "list": "Scrollable FlatList of patients. Minimal details (Name, Last Visit, Status dot).",
+      "fab": "Floating Action Button (FAB) at bottom right for 'Add Patient'. Color: Dark Charcoal (#1C1C1A) for stark contrast.",
+      "empty_state": "If no patients, show the abstract calm image, an elegant heading 'No patients yet', and a call to action."
+    },
+    "AddPatient": {
+      "layout": "Scrollable form with generous spacing between fields.",
+      "sections": "Group fields logically: Personal Info, Clinical Info, Media. Use subtle overlines for section headers.",
+      "photo_upload": "Horizontal scroll view for photos. 'Add Photo' block should be a dashed square card in bg-[#F2F2EF].",
+      "action": "Sticky bottom container with primary 'Save Patient' button."
+    },
+    "PatientProfile": {
+      "header": "Sticky header with back button and Patient Name. Option menu for 'Edit' and 'Export PDF'.",
+      "hero": "Patient basic info card (Phone, Address, Start Date).",
+      "tabs_or_sections": "Use clear vertical sections instead of tabs for mobile: 'Treatment Plan', 'Photos', 'Review History'.",
+      "review_history": "Displayed as a clean vertical timeline. Each visit shows Date, Work Done, and a thumbnail of photos.",
+      "action": "Floating 'Add Review' button."
+    },
+    "AddReviewAppointment": {
+      "layout": "Modal or Stack push. Contains Date Picker (Shadcn-like custom RN component), Text inputs for 'Work Done' and 'Notes', and Photo uploader.",
+      "exit_behavior": "Must have an intercept on 'back' or 'close' to prompt 'Discard unsaved changes?' if the form is dirty."
+    },
+    "EditPatient": {
+      "layout": "Similar to Add Patient, but pre-filled.",
+      "history": "Below the form or via a separate tab, show an 'Edit History' log (who changed what, when). Keep it strictly tabular/log formatted."
+    },
+    "ImportExport": {
+      "layout": "Centered layout with two massive, tactile cards: 'Export JSON Backup' and 'Import Backup'. Use muted colors to prevent accidental taps.",
+      "warning": "Show explicit text: 'Importing will overwrite current data. Proceed with caution.'"
+    },
+    "About": {
+      "hero": "Large hero image of modern dental clinic fading into background.",
+      "content": "Centered text. 'Built by Emergent'. Credits to 'Dr. Sukrit'. App Version info. Minimalist layout with huge typographic contrast."
+    }
+  },
+  "media": {
+    "empty_state_illustration": {
+      "url": "https://images.unsplash.com/photo-1759818291335-bbc89ee510e6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwYWJzdHJhY3QlMjBjYWxtJTIwd2hpdGV8ZW58MHx8fHwxNzc2OTY3NzQ4fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract white snowdrift with soft shadows. Use for Home screen empty state to maintain a calm, premium feel rather than a generic vector illustration."
+    },
+    "about_hero_image": {
+      "url": "https://images.pexels.com/photos/4269361/pexels-photo-4269361.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "A bright, clean modern dental clinic. Use in the About screen with a heavy white-to-transparent gradient overlay at the bottom so text remains legible."
+    }
+  },
+  "testing_and_accessibility": {
+    "test_ids": {
+      "requirement": "ALL interactive components MUST have 'testID' props (since it's React Native) following kebab-case role-based naming.",
+      "examples": [
+        "testID='home-add-patient-fab'",
+        "testID='search-patient-input'",
+        "testID='save-patient-button'",
+        "testID='patient-list-item-JohnDoe'"
+      ]
+    },
+    "accessibility": [
+      "Use accessible labels (accessibilityLabel) for icon-only buttons like the back arrow or FAB.",
+      "Ensure minimum hit area of 44x44 for all touchables."
+    ]
+  }
+}
